@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>นักสำรวจทวีปอเมริกา</title>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<nav><a href="index.html">🌎 หน้าแรก</a><a href="game.html" aria-current="page">🧭 เกม</a></nav>
+<main>
+  <section id="intro">
+    <div class="big">🧭</div>
+    <h1>นักสำรวจทวีปอเมริกา</h1>
+    <p>เดินทางจากเหนือจรดใต้ 10 ด่าน<br>❤️ มี 3 หัวใจ ⏱️ ข้อละ 20 วินาที<br>🔥 ตอบถูกติดกันได้โบนัส</p>
+    <p id="best"></p>
+    <button class="main" id="start">ออกเดินทาง!</button>
+  </section>
+
+  <section id="play" hidden>
+    <div class="hud"><span id="lives"></span><span id="combo"></span><span>⭐ <b id="score">0</b></span></div>
+    <div id="map"></div>
+    <div class="time"><div id="timebar"></div></div>
+    <h2 id="question"></h2>
+    <div id="choices"></div>
+    <div class="helps"><button id="half">✂️ ตัด 2 ตัวเลือก</button><button id="more">⏳ เพิ่ม 10 วินาที</button></div>
+    <p id="feedback" aria-live="polite"></p>
+    <button class="main" id="next" hidden></button>
+  </section>
+
+  <section id="end" hidden>
+    <div class="big" id="medal"></div>
+    <h1 id="rank"></h1>
+    <p id="result"></p>
+    <button class="main" id="again">เล่นอีกครั้ง</button>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
